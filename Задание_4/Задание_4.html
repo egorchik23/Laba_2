@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Интернет-магазин коллекционных игрушек LABUBU">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Beastly&display=swap" rel="stylesheet">
+    <title>LABUBU shop</title>
+    <style>
+        body.rubik-beastly-regular {
+            font-family: "Rubik Beastly", system-ui;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        body {
+            color: #333;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #000;
+            font-size: 32px;
+        }
+        
+        h2 {
+            color: #000;
+            font-size: 24px;
+        }
+        
+        p {
+            color: #333;
+            font-size: 16px;
+        }
+
+        a {
+            color: #00f;
+        }
+        
+        ul {
+            font-size: 20px;
+        }
+        
+        input {
+            padding: 8px;
+            border: 1px solid;
+            border-radius: 16px;
+            font-size: 15px;
+            width: 300px;
+        }
+        
+        ::placeholder {
+            padding-left: 10px;
+        }
+
+        button {
+            cursor: pointer;
+            padding: 9px;
+            border: 1px solid;
+            border-radius: 8px;
+        }
+
+        header img {
+            width: 300px;
+        }
+
+        section {
+            font-size: 0;
+            margin-bottom: 30px;
+        }
+
+        article {
+            display: inline-block;
+            width: 500px;
+            text-align: center;
+            border: 1px solid #000;
+            padding: 15px;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-sizing: border-box; 
+            font-size: 16px;
+            background-color: white;
+            height: auto; 
+        }
+
+        article img {
+            border-radius: 10px;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        article:hover {
+            transform: scale(1.05);
+        }
+
+        article button {
+            background-color: #0f0;
+            color: #000;
+            border: 0;
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+            max-width: 200px;
+            margin-top: auto;
+        }
+
+        article h3 {
+            height: 50px;
+            margin: 10px 0;
+            overflow: hidden;
+        }
+
+        article p {
+            height: 60px;
+            overflow: hidden;
+            margin: 5px 0;
+        }
+
+        article p:last-of-type {
+            height: auto;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        
+        .skidka {
+            color: #FF69B4;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://avatars.mds.yandex.net/i?id=84fbc81e40efb831a8d5df50216159239c7f9d96-5232511-images-thumbs&n=13" alt="LABUBU логотип">
+        <nav>
+            <ul>
+                <li><a href="">Главная</a></li>
+                <li><a href="">Каталог</a></li>
+                <li><a href="">О нас</a></li>
+                <li><a href="">Контакты</a></li>
+                <li><a href="">Корзина</a></li>
+            </ul>
+        </nav>
+        <form>
+            <input placeholder="Поиск товара...">
+            <button>Поиск</button>
+        </form>
+    </header>
+    
+    <main>
+        <h1>Добро пожаловать на главную страницу LABUBU shop!</h1>
+
+        <section>
+            <h2>Популярные товары</h2>
+            
+            <article onclick="location.href='Tovar/product1.html'" style="cursor: pointer;">
+                <img src="Tovar/images/1.webp" alt="labubu_brown" width="200">
+                <h3><b>Лабубу коричневая обыкновенная</b></h3>
+                <p><i>Популярная мягкая игрушка/брелок. Стандартная модель лабубы в коричневом цвете.</i></p>
+                <p><b>Цена: 55 000 руб</b></p>
+                <button>Добавить в корзину</button>
+            </article>
+                
+            <article>
+                <img src="https://avatars.mds.yandex.net/i?id=d0d7b469fdc412777669f8ae33e89111fdaf21d5-4575688-images-thumbs&n=13" alt="labubu_cola" width="200">
+                <h3><b>Лабубу coca-cola</b></h3>
+                <p><i>Популярная мягкая игрушка/брелок. Модель: лабуба в банке coca-cola.</i></p>
+                <p><b>Цена: 16 500 руб</b></p>
+                <button>Добавить в корзину</button>
+            </article>
+        </section>
+        
+        <section>
+            <h2>Товары по скидке</h2>
+
+            <article>
+                <img src="https://avatars.mds.yandex.net/i?id=5e906d79c25f801a8fd623e8eccfbd8880d5b388-4258571-images-thumbs&n=13" alt="black_labubu" width="200">
+                <h3><b>Черная лабуба</b></h3>
+                <p><i>Стильная черная лабуба для коллекции</i></p>
+                <p><b>Цена по скидке:</b> 10 0000 руб <span class="skidka">(-40%)</span></p>
+                <button>Добавить в корзину</button>
+            </article>
+                
+            <article>
+                <img src="https://avatars.mds.yandex.net/i?id=e951d15cc6ae767beefb7fde097c12bd8afc3c27-4012775-images-thumbs&n=13" alt="white_labubu" width="200">
+                <h3><b>Белая лабуба</b></h3>
+                <p><i>Нежная белая лабуба</i></p>
+                <p><b>Цена по скидке:</b> 12 000 руб <span class="skidka">(-25%)</span></p>
+                <button>Добавить в корзину</button>
+            </article>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 LABUBU shop. Все права защищены.</p>
+        <p>Контактная информация: 
+            <a href="">info@labubu.shop</a> | 
+            <a href=""> +7 (123) 456-78-90</a>
+        </p>
+        <p>Мы в соцсетях: 
+            <a href="">VK</a> | 
+            <a href="">Telegram</a> | 
+            <a href="">Instagram</a>
+        </p>
+    </footer>
+</body>
+</html>
